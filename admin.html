@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Admin Panel</title>
+    <meta name="description" content="Portfolio loyihalarini boshqarish paneli.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-page">
+    <div class="admin-bg"></div>
+
+    <main class="admin-shell">
+        <header class="admin-header">
+            <div>
+                <p class="admin-kicker mono">Portfolio CMS</p>
+                <h1>Admin Panel</h1>
+                <p class="admin-sub">Bu panel orqali website, telegram bot, mobile app va boshqa loyihalaringizni boshqarasiz.</p>
+            </div>
+            <div class="admin-header-actions">
+                <a href="index.html#projects" class="btn btn-ghost">Portfolioga qaytish</a>
+                <button type="button" id="logoutBtn" class="btn btn-ghost">Chiqish</button>
+            </div>
+        </header>
+
+        <section class="admin-auth-card" id="authCard">
+            <h2>Kirish</h2>
+            <p class="admin-note">Bu himoya yengil himoya hisoblanadi. Real production uchun backend auth ishlatish kerak.</p>
+            <form id="loginForm" class="admin-auth-form" autocomplete="off">
+                <label for="adminPassword" class="mono">Admin parol</label>
+                <input id="adminPassword" class="admin-input" type="password" placeholder="Parolni kiriting" required>
+                <button type="submit" class="btn btn-primary">Panelni ochish</button>
+                <p id="loginMessage" class="admin-message"></p>
+            </form>
+        </section>
+
+        <section class="admin-panel" id="adminPanel" hidden>
+            <div class="admin-grid">
+                <article class="admin-card">
+                    <h2 id="formTitle">Yangi loyiha qo`shish</h2>
+                    <form id="projectForm" class="admin-form" autocomplete="off">
+                        <input type="hidden" id="projectId">
+
+                        <label for="projectTitle">Nomi</label>
+                        <input id="projectTitle" class="admin-input" type="text" placeholder="Masalan: E-commerce CRM" required>
+
+                        <label for="projectType">Turi</label>
+                        <select id="projectType" class="admin-input" required></select>
+
+                        <label for="projectTag">Tag (ixtiyoriy)</label>
+                        <input id="projectTag" class="admin-input" type="text" placeholder="Masalan: FinTech, SaaS, Featured">
+
+                        <label for="projectUrl">Loyiha linki</label>
+                        <input id="projectUrl" class="admin-input" type="text" placeholder="https://example.com yoki @username" required>
+
+                        <label for="projectTech">Tech stack (vergul bilan)</label>
+                        <input id="projectTech" class="admin-input" type="text" placeholder="ASP.NET Core, PostgreSQL, Docker">
+
+                        <label for="projectDescription">Qisqa tavsif</label>
+                        <textarea id="projectDescription" class="admin-input admin-textarea" rows="5" placeholder="Loyiha nima qiladi?" required></textarea>
+
+                        <div class="admin-switch-row">
+                            <label for="projectFeatured" class="switch-label">Featured loyiha qilib ko`rsatish</label>
+                            <input id="projectFeatured" type="checkbox">
+                        </div>
+
+                        <div class="admin-metrics-grid">
+                            <div>
+                                <label for="metricValue1">Metric 1 qiymat</label>
+                                <input id="metricValue1" class="admin-input" type="text" placeholder="50k+">
+                            </div>
+                            <div>
+                                <label for="metricLabel1">Metric 1 nom</label>
+                                <input id="metricLabel1" class="admin-input" type="text" placeholder="Users">
+                            </div>
+                            <div>
+                                <label for="metricValue2">Metric 2 qiymat</label>
+                                <input id="metricValue2" class="admin-input" type="text" placeholder="99.9%">
+                            </div>
+                            <div>
+                                <label for="metricLabel2">Metric 2 nom</label>
+                                <input id="metricLabel2" class="admin-input" type="text" placeholder="Uptime">
+                            </div>
+                        </div>
+
+                        <div class="admin-form-actions">
+                            <button type="submit" class="btn btn-primary" id="saveBtn">Saqlash</button>
+                            <button type="button" class="btn btn-ghost" id="clearBtn">Tozalash</button>
+                        </div>
+                        <p id="formMessage" class="admin-message"></p>
+                    </form>
+                </article>
+
+                <article class="admin-card">
+                    <div class="admin-list-header">
+                        <h2>Loyihalar ro`yxati</h2>
+                        <span class="mono" id="projectTotal">0 ta</span>
+                    </div>
+
+                    <div class="admin-tools">
+                        <button type="button" class="btn btn-ghost" id="exportBtn">JSON export</button>
+                        <label class="btn btn-ghost import-label" for="importInput">JSON import</label>
+                        <input type="file" id="importInput" accept=".json,application/json" hidden>
+                        <button type="button" class="btn btn-ghost danger" id="resetDefaultBtn">Defaultga qaytarish</button>
+                    </div>
+
+                    <p id="listMessage" class="admin-message"></p>
+                    <div id="projectList" class="admin-project-list"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/projects-store.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

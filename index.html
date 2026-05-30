@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javlonbek To'raqulov | Backend Developer</title>
+    <meta name="description" content="Javlonbek To'raqulov — Senior Backend Developer. C#, ASP.NET Core, PostgreSQL, Docker bilan yuqori yuklamali tizimlar quraman.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>JT<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Bog'lanish</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Yangi loyihalar uchun mavjud</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line reveal-up">Javlonbek</span>
+                    <span class="title-line title-accent reveal-up delay-1">To'raqulov</span>
+                </h1>
+                <p class="hero-role reveal-up delay-2">
+                    <span class="mono">&gt;</span> Senior <span class="neon-text">Backend</span> Developer
+                </p>
+                <p class="hero-bio reveal-up delay-3">
+                    C#, ASP.NET Core va mikroservislar orqali yuqori yuklamali, 
+                    xavfsiz va tezkor backend tizimlarini quraman. Har bir millisekund muhim.
+                </p>
+                <div class="hero-actions reveal-up delay-4">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Loyihalar</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">Bog'lanish</a>
+                </div>
+                <div class="hero-stats reveal-up delay-5">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Yillik Tajriba</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Loyihalar</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="200">0</span><span class="stat-plus">k</span>
+                        <span class="stat-label">Request/soat</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal-right">
+                <div class="profile-frame">
+                    <div class="profile-ring ring-1"></div>
+                    <div class="profile-ring ring-2"></div>
+                    <div class="profile-ring ring-3"></div>
+                    <div class="profile-img-wrap">
+                        <img src="assets/profile.jpg" alt="Javlonbek To'raqulov" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="profile-fallback">JT</div>
+                    </div>
+                    <div class="profile-badge badge-tl">
+                        <span class="mono">.NET</span>
+                        <span class="badge-glow"></span>
+                    </div>
+                    <div class="profile-badge badge-br">
+                        <span class="mono">C#</span>
+                        <span class="badge-glow"></span>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <span class="card-icon">⚡</span>
+                    <div>
+                        <p class="card-title">99.9%</p>
+                        <p class="card-sub">Uptime</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="card-icon">🔒</span>
+                    <div>
+                        <p class="card-title">AES-256</p>
+                        <p class="card-sub">Security</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about section">
+            <div class="section-inner">
+                <div class="section-label">
+                    <span class="mono">01.</span> Bio
+                </div>
+                <div class="about-grid">
+                    <div class="about-text reveal-left">
+                        <h2 class="section-title">Men Haqimda</h2>
+                        <p class="about-desc">
+                            Backend dasturlash — bu shunchaki kod yozish emas, bu tizimlarni 
+                            <span class="neon-text">hayotga keltirish</span>. Men C# va .NET ekotizimida 
+                            yuqori samarali API'lar, mikroservislar va ma'lumotlar bazasi arxitekturalarini loyihalashda ixtisoslashganman.
+                        </p>
+                        <p class="about-desc">
+                            Har bir loyihaga sifat, xavfsizlik va tezkorlik prinsiplari asosida yondashaman. 
+                            Toshkent, O'zbekistonda joylashib, global loyihalar bilan ishlashga doim tayyorman.
+                        </p>
+                        <div class="about-values">
+                            <div class="value-chip">
+                                <span class="chip-icon">🎯</span> Clean Architecture
+                            </div>
+                            <div class="value-chip">
+                                <span class="chip-icon">🚀</span> High Performance
+                            </div>
+                            <div class="value-chip">
+                                <span class="chip-icon">🔐</span> Security First
+                            </div>
+                            <div class="value-chip">
+                                <span class="chip-icon">📐</span> SOLID Principles
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-timeline reveal-right">
+                        <h3 class="timeline-title">Tajriba yo'li</h3>
+                        <div class="timeline">
+                            <div class="timeline-item active">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-line"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-period mono">Present</span>
+                                    <h4>Senior Backend Engineer</h4>
+                                    <p>Zamonaviy arxitektura asosida yuqori yuklanishli tizimlarni loyihalash va amalga oshirish. Microservices va Clean Architecture.</p>
+                                    <span class="timeline-tag">Enterprise</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-line"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-period mono">2021 – 2023</span>
+                                    <h4>Middle .NET Developer</h4>
+                                    <p>FinTech loyihalarida tranzaksion xavfsizlikni ta'minlash va API xizmatlarini optimallashtirish.</p>
+                                    <span class="timeline-tag">FinTech</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-period mono">2019 – 2021</span>
+                                    <h4>Junior Web Developer</h4>
+                                    <p>Kichik va o'rta biznes uchun web ilovalar yaratish. MSSQL va PostgreSQL bilan ishlash boshlandi.</p>
+                                    <span class="timeline-tag">Web Dev</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills section">
+            <div class="section-inner">
+                <div class="section-label">
+                    <span class="mono">02.</span> Stack
+                </div>
+                <h2 class="section-title center reveal-up">Texnologiyalar</h2>
+                <p class="section-sub center reveal-up">Backend arxitekturasining o'zagi</p>
+
+                <div class="skills-grid reveal-up">
+                    <div class="skill-card primary-card">
+                        <div class="skill-card-glow"></div>
+                        <div class="skill-icon">⬡</div>
+                        <h3>C# / .NET</h3>
+                        <p>Asosiy til va ekotizim. Async/Await, LINQ, Multithreading — zamonaviy C# ning barcha imkoniyatlaridan foydalanaman.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="95"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>.NET 8/10</span><span>LINQ</span><span>Async</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚙</div>
+                        <h3>ASP.NET Core</h3>
+                        <p>Yuqori yuklamali Web API va mikroservislar qurish. DI, Middleware, gRPC integratsiyalari.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="92"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Web API</span><span>gRPC</span><span>SignalR</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🗄</div>
+                        <h3>PostgreSQL</h3>
+                        <p>Ma'lumotlar bazasini loyihalash, indekslash strategiyasi va murakkab so'rovlarni optimallashtirish.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="88"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Indexing</span><span>Partitioning</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🔗</div>
+                        <h3>Entity Framework Core</h3>
+                        <p>Code-first migratsiyalar, shadow properties va ishlash samaradorligini sozlash.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="90"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Code-First</span><span>Migrations</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🐳</div>
+                        <h3>Docker</h3>
+                        <p>Konteynerizatsiya va orkestratsiya. Mikroservislarni Docker Compose yoki Kubernetes bilan boshqarish.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="82"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Compose</span><span>K8s</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>Redis</h3>
+                        <p>Kesh tizimlarini sozlash va real-vaqt ma'lumotlari uchun yuqori tezlikdagi xotira tizimi.</p>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="80"></div>
+                        </div>
+                        <div class="skill-tags">
+                            <span>Caching</span><span>Pub/Sub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="also-know reveal-up">
+                    <span class="also-label mono">// Shuningdek:</span>
+                    <div class="also-tags">
+                        <span>Git & GitHub</span>
+                        <span>REST API</span>
+                        <span>JWT Auth</span>
+                        <span>RabbitMQ</span>
+                        <span>CI/CD</span>
+                        <span>GitHub Actions</span>
+                        <span>MSSQL</span>
+                        <span>Swagger/OpenAPI</span>
+                        <span>Clean Architecture</span>
+                        <span>CQRS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects section">
+            <div class="section-inner">
+                <div class="section-label">
+                    <span class="mono">03.</span> Work
+                </div>
+                <h2 class="section-title center reveal-up">Bajarilgan Ishlar</h2>
+                <p class="section-sub center reveal-up">Robust, scalable va xavfsiz backend tizimlar</p>
+
+                <div class="project-controls reveal-up">
+                    <div class="project-filters" id="projectFilters">
+                        <button type="button" class="project-filter active" data-type="all">Barchasi</button>
+                        <button type="button" class="project-filter" data-type="website">Website</button>
+                        <button type="button" class="project-filter" data-type="telegram-bot">Telegram Bot</button>
+                        <button type="button" class="project-filter" data-type="mobile-app">Mobile App</button>
+                        <button type="button" class="project-filter" data-type="api-service">API Service</button>
+                    </div>
+                    <div class="project-actions-bar">
+                        <span class="project-count mono" id="projectCount">0 ta loyiha</span>
+                        <a href="admin.html" class="btn btn-ghost btn-admin" title="Loyihalarni boshqarish">
+                            Admin Panel
+                        </a>
+                    </div>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid"></div>
+                <p class="project-empty mono" id="projectEmpty" hidden>Tanlangan turda loyihalar topilmadi.</p>
+
+                <div class="github-cta reveal-up">
+                    <span class="mono">// Barcha ishlarimni ko'rish uchun:</span>
+                    <a href="https://github.com/javlon-toraqulov" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385c.6.105.825-.255.825-.57c0-.285-.015-1.23-.015-2.235c-3.015.555-3.795-.735-4.035-1.41c-.135-.345-.72-1.41-1.23-1.695c-.42-.225-1.02-.78-.015-.795c.945-.015 1.62.87 1.845 1.23c1.08 1.815 2.805 1.305 3.495.99c.105-.78.42-1.305.765-1.605c-2.67-.3-5.46-1.335-5.46-5.925c0-1.305.465-2.385 1.23-3.225c-.12-.3-.54-1.53.12-3.18c0 0 1.005-.315 3.3 1.23c.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23c.66 1.65.24 2.88.12 3.18c.765.84 1.23 1.905 1.23 3.225c0 4.605-2.805 5.625-5.475 5.925c.435.375.81 1.095.81 2.22c0 1.605-.015 2.895-.015 3.3c0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                        GitHub Profil
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact section">
+            <div class="section-inner">
+                <div class="section-label">
+                    <span class="mono">04.</span> Connect
+                </div>
+                <h2 class="section-title center reveal-up">Bog'lanish</h2>
+                <p class="section-sub center reveal-up">Loyihangiz haqida gaplashishga tayyorman</p>
+
+                <div class="contact-grid">
+                    <!-- Social Links -->
+                    <div class="contact-info reveal-left">
+                        <h3>Ijtimoiy Tarmoqlar</h3>
+                        <div class="social-list">
+                            <a href="https://t.me/toraqulov_71" target="_blank" rel="noopener noreferrer" class="social-item" id="link-tg">
+                                <div class="social-icon tg-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                </div>
+                                <div class="social-info">
+                                    <span class="social-name">Telegram</span>
+                                    <span class="social-handle mono">@toraqulov_71</span>
+                                </div>
+                                <span class="social-arrow">→</span>
+                            </a>
+                            <a href="https://instagram.com/_toraqulov__71" target="_blank" rel="noopener noreferrer" class="social-item" id="link-ig">
+                                <div class="social-icon ig-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                                </div>
+                                <div class="social-info">
+                                    <span class="social-name">Instagram</span>
+                                    <span class="social-handle mono">@_toraqulov__71</span>
+                                </div>
+                                <span class="social-arrow">→</span>
+                            </a>
+                            <a href="https://github.com/javlon-toraqulov" target="_blank" rel="noopener noreferrer" class="social-item" id="link-gh">
+                                <div class="social-icon gh-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385c.6.105.825-.255.825-.57c0-.285-.015-1.23-.015-2.235c-3.015.555-3.795-.735-4.035-1.41c-.135-.345-.72-1.41-1.23-1.695c-.42-.225-1.02-.78-.015-.795c.945-.015 1.62.87 1.845 1.23c1.08 1.815 2.805 1.305 3.495.99c.105-.78.42-1.305.765-1.605c-2.67-.3-5.46-1.335-5.46-5.925c0-1.305.465-2.385 1.23-3.225c-.12-.3-.54-1.53.12-3.18c0 0 1.005-.315 3.3 1.23c.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23c.66 1.65.24 2.88.12 3.18c.765.84 1.23 1.905 1.23 3.225c0 4.605-2.805 5.625-5.475 5.925c.435.375.81 1.095.81 2.22c0 1.605-.015 2.895-.015 3.3c0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                                </div>
+                                <div class="social-info">
+                                    <span class="social-name">GitHub</span>
+                                    <span class="social-handle mono">javlon-toraqulov</span>
+                                </div>
+                                <span class="social-arrow">→</span>
+                            </a>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-pulse"></div>
+                            <div>
+                                <p class="location-label mono">// Joylashuv</p>
+                                <p class="location-name">Toshkent, O'zbekiston</p>
+                                <p class="location-avail">Masofaviy ishlashga tayyor ✓</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrap reveal-right">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label mono">// Ismingiz</label>
+                                <input type="text" id="name" class="form-input" placeholder="To'liq ismingiz" required autocomplete="off">
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactDetails" class="form-label mono">// Aloqa</label>
+                                <input type="text" id="contactDetails" class="form-input" placeholder="+998 XX XXX XX XX yoki @telegram" required autocomplete="off">
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label mono">// Xabar</label>
+                                <textarea id="message" class="form-input form-textarea" placeholder="Loyihangiz haqida yozing..." rows="5" required></textarea>
+                                <div class="input-line"></div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="contact-submit">
+                                <span class="btn-text">Yuborish</span>
+                                <span class="btn-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+                                </span>
+                            </button>
+                            <div id="formStatus" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="mono footer-logo">&lt;JT/&gt;</span>
+            <p class="footer-text">© 2026 Javlonbek To'raqulov. Built with ❤️ and C#</p>
+            <div class="footer-links">
+                <a href="https://t.me/toraqulov_71" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a href="https://github.com/javlon-toraqulov" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/projects-store.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
